@@ -1,0 +1,12 @@
+﻿وب‌سرور چندنخی | درس سیستم‌های عامل دانشگاه اصفهان
+نگین خرسندپور (neginkhorsandpour)
+اریسا صالحی (Arisa-Salehi)
+
+مخزن پروژه
+https://github.com/neginkhorsandpour/multithreaded-web-server-os
+
+تاریخچهٔ کامیت‌های شاخهٔ اصلی
+https://github.com/neginkhorsandpour/multithreaded-web-server-os/commits/main/
+
+نسخهٔ کد و آزمون‌های تحویلی
+https://github.com/neginkhorsandpour/multithreaded-web-server-os/tree/13a4d6b50349ab93c6e71c91d0bf52465c66a885
